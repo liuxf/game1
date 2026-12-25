@@ -1,4 +1,4 @@
-liuxf.github.com
+game1
 ================
 
-* liuxf.github.com
+* game1
